@@ -1,0 +1,14 @@
+main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 80px; }
+.hero { text-align: center; padding: 48px 0; }
+.hero h1 { font-size: 40px; color: var(--brand-dark); }
+.tagline { font-size: 20px; margin: 8px 0; }
+.phone a { color: var(--brand-dark); font-weight: 700; }
+.section { margin: 40px 0; }
+.section h2 { font-size: 26px; margin-bottom: 16px; color: var(--brand-dark); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 14px; padding: 20px; box-shadow: 0 4px 16px rgba(16,32,58,.08); }
+.card .speed { font-size: 22px; font-weight: 700; color: var(--brand); }
+.card .price { font-size: 18px; margin: 6px 0; }
+.card ul { margin: 8px 0 0 18px; }
+.muted { color: #5a6b8c; margin-top: 8px; }
+footer { text-align: center; padding: 32px 0; color: #5a6b8c; }
